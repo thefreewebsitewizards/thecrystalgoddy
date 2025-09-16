@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystal Goddy - Filmmaker & Artist</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">CRYSTAL GODDY</a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#featured" class="nav-link">Featured</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">AWARD-WINNING FILMMAKER</div>
+            <h1 class="hero-title">STORYTELLING THROUGH CINEMA</h1>
+            <p class="hero-description">From geophysics to the silver screen, Crystal Goddy crafts narratives that transcend boundaries and inspire change across international film festivals.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('featured')">
+                    <span class="btn-icon">▶</span>
+                    Watch Reel
+                </button>
+                <button class="btn-secondary" onclick="scrollToSection('about')">
+                    <span class="btn-icon">ℹ</span>
+                    More Info
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="profile-image"></div>
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">The Artist Behind the Lens</h2>
+                    <div class="about-story">
+                        <p>My journey is a testament to the power of passion and perseverance. From earning a bachelor's degree in Applied Geophysics to becoming an award-winning filmmaker, my path has been one of constant evolution and artistic discovery.</p>
+                        
+                        <p>In 2017, I emerged as the maiden Queen of the Beauty of Africa International, a victory that ignited my passion for performance and storytelling. This led to the prestigious Amnesty International Crown in 2019 and a Diploma in Acting for Film.</p>
+                        
+                        <p>Currently holding a Master's degree with Honors in Filmmaking, my work has been recognized at film festivals in Milan, Florence, and Hollywood, where I've earned the title of Best Film Director on three occasions.</p>
+                        
+                        <div class="achievements">
+                            <div class="achievement-item">
+                                <div class="achievement-number">20+</div>
+                                <div class="achievement-label">Films Featured</div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-number">3</div>
+                                <div class="achievement-label">Best Director Awards</div>
+                            </div>
+                            <div class="achievement-item">
+                                <div class="achievement-number">2</div>
+                                <div class="achievement-label">International Crowns</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Content -->
+    <section id="featured" class="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Work</h2>
+            <div class="featured-grid">
+                <div class="featured-item main-feature">
+                    <div class="featured-image"></div>
+                    <div class="featured-overlay">
+                        <div class="featured-badge">BEST FIRST TIME DIRECTOR</div>
+                        <h3 class="featured-title">A Short Film Fairytale</h3>
+                        <p class="featured-desc">Once upon a time in a land where dreams collided with reality, an aspiring international filmmaker embarked on a journey filled with twists, turns, and a sprinkle of chaos. With a trusty crew of talented actors, we braved the storm of hiccups and hurdles to create a gem that sparkled brighter than the Hollywood sign!</p>
+                        <div class="featured-meta">
+                            <span class="year">2024</span>
+                            <span class="genre">Short Film</span>
+                            <span class="duration">Florence Film Awards</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-image"></div>
+                    <div class="featured-overlay">
+                        <h3 class="featured-title">Master's Degree Achievement</h3>
+                        <p class="featured-desc">Navigated the challenges of master's degree with strength, brilliance, and unparalleled determination. Proving that beauty and brains go hand in hand through hard work and unwavering commitment.</p>
+                    </div>
+                </div>
+                <div class="featured-item">
+                    <div class="featured-image">
+                        <video autoplay muted loop>
+                            <source src="assets/feature_work3.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="featured-overlay">
+                        <h3 class="featured-title">Idemuzza</h3>
+                        <p class="featured-desc">A captivating creative project showcasing artistic vision and innovative storytelling techniques.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Carousel -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Film Portfolio</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" id="prevBtn">‹</button>
+                <div class="carousel" id="filmCarousel">
+                    <div class="carousel-item">
+                        <div class="project-poster film-portfolio-1"></div>
+                        <div class="project-info">
+                            <h4>Troublous Weekend</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>The Journey Within</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>Cultural Bridges</h4>
+                            <span class="project-year">2023</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>Voices Unheard</h4>
+                            <span class="project-year">2023</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>Breaking Boundaries</h4>
+                            <span class="project-year">2022</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>Silent Stories</h4>
+                            <span class="project-year">2022</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster"></div>
+                        <div class="project-info">
+                            <h4>New Horizons</h4>
+                            <span class="project-year">2021</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Acting Portfolio -->
+    <section class="projects acting-section">
+        <div class="container">
+            <h2 class="section-title">Acting Portfolio</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev" id="actingPrevBtn">‹</button>
+                <div class="carousel" id="actingCarousel">
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-1"></div>
+                        <div class="project-info">
+                            <h4>Queen of the Night</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-2"></div>
+                        <div class="project-info">
+                            <h4>Before Dawn</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-3"></div>
+                        <div class="project-info">
+                            <h4>Troublous Weekend</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-4"></div>
+                        <div class="project-info">
+                            <h4>Idemuza</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-5"></div>
+                        <div class="project-info">
+                            <h4>prueba</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="project-poster acting-portfolio-6"></div>
+                        <div class="project-info">
+                            <h4>The 7th Commandment</h4>
+                            <span class="project-year">2024</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="actingNextBtn">›</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Behind the Scenes</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <video class="gallery-video" id="video1">
+                        <source src="assets/bts1.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🎬</span>
+                        <p>BTS Video 1</p>
+                    </div>
+                    <div class="play-button" onclick="toggleVideo('video1')" data-state="play">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                            <polygon class="play-icon" points="24,18 24,42 42,30" fill="#000"/>
+                            <rect class="pause-icon" x="22" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                            <rect class="pause-icon" x="32" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <video class="gallery-video" id="video2">
+                        <source src="assets/bts2.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🎭</span>
+                        <p>BTS Video 2</p>
+                    </div>
+                    <div class="play-button" onclick="toggleVideo('video2')" data-state="play">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                            <polygon class="play-icon" points="24,18 24,42 42,30" fill="#000"/>
+                            <rect class="pause-icon" x="22" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                            <rect class="pause-icon" x="32" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <video class="gallery-video" id="video3">
+                        <source src="assets/bts3.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                    <div class="gallery-overlay">
+                        <span class="gallery-icon">🏆</span>
+                        <p>BTS Video 3</p>
+                    </div>
+                    <div class="play-button" onclick="toggleVideo('video3')" data-state="play">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <circle cx="30" cy="30" r="30" fill="rgba(255,255,255,0.9)"/>
+                            <polygon class="play-icon" points="24,18 24,42 42,30" fill="#000"/>
+                            <rect class="pause-icon" x="22" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                            <rect class="pause-icon" x="32" y="18" width="6" height="24" fill="#000" style="display:none"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Create Something Extraordinary</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to Collaborate?</h3>
+                    <p>Whether you're looking for a visionary director, compelling actress, or creative collaborator, let's bring your story to life.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>hello@crystalgoddy.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span>Available for projects worldwide</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">IMDb</a>
+                        <a href="#" class="social-link">Vimeo</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <input type="text" placeholder="Project Type" required>
+                    <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">
+                        <span class="btn-icon">📤</span>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>CRYSTAL GODDY</h3>
+                    <p>Award-winning filmmaker and actress crafting stories that inspire change.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Connect</h4>
+                        <a href="https://instagram.com/crystalgoddy" target="_blank" rel="noopener noreferrer">Instagram</a>
+                        <a href="https://linkedin.com/in/crystalgoddy" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://imdb.com/name/crystalgoddy" target="_blank" rel="noopener noreferrer">IMDb</a>
+                        <a href="https://vimeo.com/crystalgoddy" target="_blank" rel="noopener noreferrer">Vimeo</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Crystal Goddy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+            <video class="lightbox-video" controls>
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
